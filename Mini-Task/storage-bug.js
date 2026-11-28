@@ -12,15 +12,29 @@
 const STORAGE_KEY = "s2b_registrations";
 
 function loadRegistrations() {
-  // BUG 1 & 2: Crashes on null/corrupted JSON and skips Array.isArray() check
-  const raw = localStorage.getItem(STORAGE_KEY);
-  return JSON.parse(raw);
+    const raw = localStorage.getItem(STORAGE_KEY);
+
+    if (!raw) {
+        return [];
+    }
+
+    try {
+        const data = JSON.parse(raw);
+
+        if (Array.isArray(data)) {
+            return data;
+        }
+
+        return [];
+    } catch (error) {
+        return [];
+    }
 }
 
 function saveRegistration(regObj) {
-  const list = loadRegistrations();
-  list.push(regObj);
+    const list = loadRegistrations();
 
-  // BUG 3: Writes "[object Object]" because array is not serialized with JSON.stringify()
-  localStorage.setItem(STORAGE_KEY, list);
+    list.push(regObj);
+
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
 }

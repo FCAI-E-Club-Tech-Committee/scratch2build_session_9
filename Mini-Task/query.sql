@@ -7,10 +7,23 @@
 --   event_title  -> TEXT NOT NULL
 --   status       -> TEXT DEFAULT 'confirmed'
 
+CREATE TABLE registrations (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    student_name TEXT NOT NULL,
+    event TEXT DEFAULT 'confirmed'
+);
+
 
 
 -- TODO 2: Insert 2 sample registrations into `registrations`
 
+INSERT INTO registerations (student_name, event_title)
+VALUES ('Ali Abdelhamid', 'SQL session');
+
 
 
 -- TODO 3: Select id, student_name, and event_title where status is 'confirmed'
+
+SELECT id, student_name, event_title
+FROM registrations
+WHERE status = 'confirmed'

@@ -19,11 +19,11 @@ function loadRegistrations() {
   }
   try{
     const x = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed : [];
+    return Array.isArray(x) ? parsed : [];
   }catch (error) {
     return [];
 }
-
+}
 function saveRegistration(regObj) {
   const list = loadRegistrations();
   list.push(regObj);

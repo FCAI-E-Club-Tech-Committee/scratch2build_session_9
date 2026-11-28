@@ -97,11 +97,11 @@ Open `query.sql` and complete the three TODOs. You can test them in any SQLite r
 
 ## Done Checklist
 
-- [ ] The page loads with empty storage and no console errors
-- [ ] **Application → Local Storage → `s2b_registrations`** holds a valid JSON array
-- [ ] 2 names are still listed after a refresh
-- [ ] Typing `{broken` into the stored value and refreshing does not crash the page
-- [ ] `query.sql` runs and returns your 2 confirmed rows
+- [x] The page loads with empty storage and no console errors
+- [x] **Application → Local Storage → `s2b_registrations`** holds a valid JSON array
+- [x] 2 names are still listed after a refresh
+- [x] Typing `{broken` into the stored value and refreshing does not crash the page
+- [x] `query.sql` runs and returns your 2 confirmed rows
 
 When everything passes, type **`DONE`** in the live session chat.
 

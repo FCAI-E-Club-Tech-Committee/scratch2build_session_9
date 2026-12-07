@@ -9,6 +9,9 @@
  *  3. saveRegistration(regObj) saves "[object Object]" instead of a JSON string.
  */
 
+
+const STORAGE_KEY = "s2b_registrations";
+
 function loadRegistrations() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);

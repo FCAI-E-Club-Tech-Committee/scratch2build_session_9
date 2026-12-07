@@ -1,6 +1,7 @@
 -- Mini-Task — Part B: SQL Warm-Up
 -- Run in sqliteonline.com, dbfiddle.uk (SQLite), or VS Code SQLite
 
+
 CREATE TABLE registrations (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   student_name TEXT NOT NULL,
